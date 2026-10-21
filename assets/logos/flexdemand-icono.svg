@@ -1,0 +1,33 @@
+<svg viewBox="0 0 300 300" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F3864"/>
+      <stop offset="100%" stop-color="#188A80"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Badge -->
+  <circle cx="150" cy="150" r="145" fill="url(#bgGrad)"/>
+
+  <!-- Aggregated demand nodes + connections -->
+  <g stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="3">
+    <line x1="92" y1="92" x2="138" y2="122"/>
+    <line x1="208" y1="92" x2="162" y2="122"/>
+    <line x1="92" y1="208" x2="138" y2="178"/>
+    <line x1="208" y1="208" x2="162" y2="178"/>
+  </g>
+  <g fill="#F4B740">
+    <circle cx="92" cy="92" r="10.5"/>
+    <circle cx="208" cy="92" r="10.5"/>
+    <circle cx="92" cy="208" r="10.5"/>
+    <circle cx="208" cy="208" r="10.5"/>
+  </g>
+
+  <!-- Flex bolt -->
+  <path d="M150,52 C110,94 190,116 150,150 C110,184 190,206 150,248"
+        fill="none" stroke="#FFFFFF" stroke-width="19"
+        stroke-linecap="round" stroke-linejoin="round"/>
+
+  <!-- Aggregator hub -->
+  <circle cx="150" cy="150" r="13" fill="#F4B740"/>
+</svg>

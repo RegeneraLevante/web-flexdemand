@@ -1,0 +1,42 @@
+<svg viewBox="0 0 840 220" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#1F3864"/>
+      <stop offset="100%" stop-color="#188A80"/>
+    </linearGradient>
+  </defs>
+
+  <!-- ICON -->
+  <g transform="translate(10,10)">
+    <circle cx="120" cy="120" r="118" fill="url(#bgGrad)"/>
+
+    <g stroke="#FFFFFF" stroke-opacity="0.32" stroke-width="2.6">
+      <line x1="70" y1="70" x2="110" y2="97"/>
+      <line x1="170" y1="70" x2="130" y2="97"/>
+      <line x1="70" y1="170" x2="110" y2="143"/>
+      <line x1="170" y1="170" x2="130" y2="143"/>
+    </g>
+    <g fill="#F4B740">
+      <circle cx="70" cy="70" r="8.5"/>
+      <circle cx="170" cy="70" r="8.5"/>
+      <circle cx="70" cy="170" r="8.5"/>
+      <circle cx="170" cy="170" r="8.5"/>
+    </g>
+
+    <path d="M120,42 C88,76 152,94 120,120 C88,146 152,164 120,198"
+          fill="none" stroke="#FFFFFF" stroke-width="15.5"
+          stroke-linecap="round" stroke-linejoin="round"/>
+
+    <circle cx="120" cy="120" r="10.5" fill="#F4B740"/>
+  </g>
+
+  <!-- WORDMARK -->
+  <g font-family="Arial, Helvetica, sans-serif" font-weight="700">
+    <text x="290" y="140" font-size="76" letter-spacing="1" fill="#1F3864">FLEX<tspan fill="#188A80">DEMAND</tspan></text>
+  </g>
+
+  <line x1="292" y1="168" x2="742" y2="168" stroke="#F4B740" stroke-width="4"/>
+
+  <text x="290" y="200" font-family="Arial, Helvetica, sans-serif" font-size="24"
+        fill="#595959">Agregación inteligente de la demanda eléctrica</text>
+</svg>

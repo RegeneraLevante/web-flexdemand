@@ -1,0 +1,469 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FLEXDEMAND – Agregación inteligente de la demanda eléctrica</title>
+<meta name="description" content="FLEXDEMAND: proyecto de innovación para flexibilizar el sistema eléctrico mediante agregadores de demanda. Financiado por la Unión Europea – NextGenerationEU, en el marco del Plan de Recuperación, Transformación y Resiliencia.">
+<meta name="theme-color" content="#1F3864">
+<meta property="og:type" content="website">
+<meta property="og:title" content="FLEXDEMAND – Agregación inteligente de la demanda eléctrica">
+<meta property="og:description" content="Proyecto de innovación financiado por la Unión Europea – NextGenerationEU (PRTR) y gestionado por el IDAE.">
+<link rel="icon" href="assets/logos/flexdemand-icono.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/inter-regular.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/inter-bold.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/styles.css">
+<script>document.documentElement.classList.add('js');</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ================= LOGOTIPOS OFICIALES (cabecera) =================
+     Orden y disposición según el Manual de imagen del IDAE:
+     UE · MITECO + IDAE · PRTR · Nuevos Modelos de Negocio.
+     Misma altura, sin deformar ni recolorear, sobre fondo blanco.
+     Los logos propios del proyecto van en una segunda línea (barra de abajo). -->
+<div class="fundbar" role="region" aria-label="Financiación y entidades institucionales">
+  <div class="wrap fundbar__in">
+    <img class="lg" src="assets/logos/ue-nextgenerationeu.png" width="3347" height="836" alt="Financiado por la Unión Europea – NextGenerationEU">
+    <div class="fundbar__inst">
+      <a href="https://www.idae.es" target="_blank" rel="noopener"><img class="lg" src="assets/logos/miteco-idae.png" width="975" height="156" alt="Gobierno de España. Ministerio para la Transición Ecológica y el Reto Demográfico. IDAE, Instituto para la Diversificación y Ahorro de la Energía"></a>
+      <a href="https://planderecuperacion.gob.es" target="_blank" rel="noopener"><img class="lg" src="assets/logos/prtr.png" width="1751" height="304" alt="Plan de Recuperación, Transformación y Resiliencia"></a>
+      <img class="lg" src="assets/logos/nuevos-modelos-de-negocio.png" width="1400" height="428" alt="Nuevos Modelos de Negocio">
+    </div>
+  </div>
+</div>
+
+<header class="nav">
+  <div class="wrap nav__in">
+    <a class="brand" href="#inicio" aria-label="FLEXDEMAND, inicio">
+      <img src="assets/logos/flexdemand-icono.svg" alt="" width="38" height="38">
+      <span>FLEX<b>DEMAND</b></span>
+    </a>
+    <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú">
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 6h16M3 11h16M3 16h16"/></svg>
+    </button>
+    <nav aria-label="Principal">
+      <ul class="nav__links" id="menu">
+        <li><a href="#proyecto">El proyecto</a></li>
+        <li><a href="#actuaciones">Actuaciones</a></li>
+        <li><a href="#resultados">Resultados</a></li>
+        <li><a href="#novedades">Novedades</a></li>
+        <li><a href="#difusion">Difusión</a></li>
+        <li><a href="#financiacion">Financiación</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="contenido">
+
+<!-- ================= HERO ================= -->
+<section class="hero" id="inicio" aria-labelledby="h-hero">
+  <div class="wrap hero__in">
+    <div>
+      <p class="eyebrow"><span class="pulse" aria-hidden="true"></span> Proyecto en ejecución · desde el 1 de enero de 2025</p>
+      <h1 id="h-hero">FLEX<span>DEMAND</span></h1>
+      <p class="hero__sub">Agregación inteligente de la demanda eléctrica</p>
+      <p class="hero__lead">Un modelo de negocio para que edificios, comunidades energéticas e instalaciones con autoconsumo puedan reunir su flexibilidad y ofrecerla al sistema eléctrico, integrando más energía renovable en la red.</p>
+      <div class="hero__cta">
+        <a class="btn btn--amber" href="#proyecto">Conocer el proyecto</a>
+        <a class="btn btn--ghost" href="#novedades">Últimas novedades</a>
+      </div>
+    </div>
+    <div class="hero__art" aria-hidden="true">
+      <svg viewBox="0 0 440 440" fill="none">
+        <circle cx="220" cy="220" r="205" stroke="#fff" stroke-opacity=".10" stroke-width="1.5"/>
+        <circle cx="220" cy="220" r="150" stroke="#fff" stroke-opacity=".14" stroke-width="1.5"/>
+        <g class="art-flow" stroke="#fff" stroke-opacity=".55" stroke-width="2.2" stroke-linecap="round">
+          <line x1="86" y1="86" x2="196" y2="168"/>
+          <line x1="354" y1="86" x2="244" y2="168"/>
+          <line x1="86" y1="354" x2="196" y2="272"/>
+          <line x1="354" y1="354" x2="244" y2="272"/>
+          <line x1="40" y1="220" x2="190" y2="220" stroke-opacity=".3"/>
+          <line x1="400" y1="220" x2="250" y2="220" stroke-opacity=".3"/>
+        </g>
+        <g fill="#F4B740">
+          <circle cx="86" cy="86" r="17"/><circle cx="354" cy="86" r="17"/>
+          <circle cx="86" cy="354" r="17"/><circle cx="354" cy="354" r="17"/>
+        </g>
+        <g fill="#fff" fill-opacity=".85"><circle cx="40" cy="220" r="9"/><circle cx="400" cy="220" r="9"/></g>
+        <path d="M220 62 C158 120 282 160 220 220 C158 280 282 320 220 378" stroke="#fff" stroke-width="30" stroke-linecap="round" stroke-linejoin="round"/>
+        <circle cx="220" cy="220" r="26" fill="#F4B740"/>
+        <circle cx="220" cy="220" r="26" stroke="#fff" stroke-opacity=".5" stroke-width="2"/>
+      </svg>
+    </div>
+  </div>
+  <div class="wrap">
+    <p class="hero__fund">
+      <a href="#financiacion"><strong>Plan de Recuperación, Transformación y Resiliencia – Financiado por la Unión Europea – NextGenerationEU</strong><br>Proyecto apoyado por el IDAE y el Ministerio para la Transición Ecológica y el Reto Demográfico.</a>
+    </p>
+  </div>
+</section>
+
+<!-- ================= DATOS CLAVE ================= -->
+<section class="facts" aria-label="Datos clave del proyecto">
+  <div class="wrap">
+    <div class="facts__grid">
+      <div class="fact">
+        <span class="fact__k">Estado</span>
+        <span class="fact__v" id="fact-mes">En ejecución</span>
+        <div class="progress" role="progressbar" aria-label="Avance temporal del proyecto" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><i id="fact-bar"></i></div>
+        <p id="fact-fechas">Inicio: 1 de enero de 2025</p>
+      </div>
+      <div class="fact"><span class="fact__k">Duración</span><span class="fact__v">24 <small>meses</small></span><p>Plan de trabajo en tres actividades</p></div>
+      <div class="fact"><span class="fact__k">Consorcio</span><span class="fact__v">2 <small>entidades</small></span><p>REGENERA (coordinador) y Universitat Politècnica de València</p></div>
+      <div class="fact"><span class="fact__k">Ámbito</span><span class="fact__v">2 <small>comunidades</small></span><p>Región de Murcia y Comunitat Valenciana</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= EL PROYECTO ================= -->
+<section class="section" id="proyecto" aria-labelledby="h-proyecto">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">El proyecto</p>
+      <h2 id="h-proyecto">Flexibilizar la demanda para integrar más renovables</h2>
+      <p class="lead"><strong>Flexibilización del sistema eléctrico mediante la introducción de agregadores para la gestión de la demanda eléctrica</strong> (FLEXDEMAND).</p>
+    </div>
+
+    <div class="cols">
+      <div class="prose">
+        <h3>El reto</h3>
+        <p>El crecimiento de las renovables, en especial de la fotovoltaica, depende de variables que no se controlan: radiación, nubosidad, viento, temperatura. En las épocas de mayor producción puede haber más generación a precio cero que demanda, con sobrecargas en las líneas y vertidos de energía. Por eso la flexibilidad del consumo y de la producción es cada vez más valiosa, sobre todo en las redes de distribución.</p>
+        <p>Pero un consumidor por sí solo aporta poca flexibilidad, dispone de poca información y herramientas para medirla, y los operadores de red la ven como un recurso muy disperso y difícil de manejar.</p>
+        <h3>La solución: el agregador</h3>
+        <p>El <strong>agregador</strong>, figura definida en la Directiva (UE) 2019/944, reúne la flexibilidad de muchos prosumidores y la ofrece como un recurso seguro, fiable y competitivo a operadores de red, distribuidoras y comercializadoras. FLEXDEMAND estudia cómo hacerlo viable en España y desarrolla las herramientas para ello.</p>
+      </div>
+
+      <figure class="card flow" aria-label="Esquema de funcionamiento del agregador">
+        <div class="flow__col">
+          <p class="flow__h">Prosumidores</p>
+          <div class="node">Edificios terciarios, oficinas y centros de datos</div>
+          <div class="node">Residencial y comunidades energéticas</div>
+          <div class="node">Industria y logística con cargas térmicas</div>
+        </div>
+        <span class="flow__arrow" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h18M15 6l7 7-7 7"/></svg></span>
+        <div class="flow__hub">
+          <img src="assets/logos/flexdemand-icono.svg" alt="" width="56" height="56">
+          <b>Agregador</b>
+          <small>Plataforma de monitorización, control y simulación</small>
+        </div>
+        <span class="flow__arrow" aria-hidden="true"><svg width="26" height="26" viewBox="0 0 26 26" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 13h18M15 6l7 7-7 7"/></svg></span>
+        <div class="flow__col">
+          <p class="flow__h">Usuarios de la flexibilidad</p>
+          <div class="node">Operador del sistema y distribuidoras</div>
+          <div class="node">Comercializadoras y generadores</div>
+          <div class="node">Mercados mayorista, de balance y de servicios complementarios</div>
+        </div>
+        <figcaption>Esquema simplificado del nuevo papel del agregador, basado en el marco USEF (Universal Smart Energy Framework) citado en la memoria del proyecto.</figcaption>
+      </figure>
+    </div>
+
+    <div style="margin-top: clamp(36px, 5vw, 64px)">
+      <p class="callout"><strong>Objetivo principal:</strong> crear un modelo de negocio viable para la agregación de recursos energéticos de prosumidores en el mercado y validarlo en la situación actual, evaluando el impacto en todos los agentes implicados, de modo que todos salgan beneficiados. Además, aportará mayor estabilidad y resiliencia a la red eléctrica.</p>
+    </div>
+
+    <div class="cols" style="margin-top: clamp(36px, 5vw, 64px)">
+      <div>
+        <h3 class="h3">Objetivos específicos</h3>
+        <ol class="objs" style="grid-template-columns: 1fr">
+          <li><span><b>Identificar y caracterizar prosumidores</b> adecuados para ser agregados y evaluar la capacidad de flexibilidad conjunta.</span></li>
+          <li><span><b>Definir escenarios</b> para la actividad del agregador, incluida la regulación y el sistema de transacción en el mercado eléctrico.</span></li>
+          <li><span><b>Aumentar la información y la variedad de recursos</b> del prosumidor, con hasta un 3 % más de energía flexibilizada al año.</span></li>
+          <li><span><b>Definir la tecnología</b> de monitorización y control de las instalaciones y la necesaria en la plataforma del agregador.</span></li>
+          <li><span><b>Modelar y simular</b> el sistema y sus retornos económicos con una plataforma novedosa.</span></li>
+        </ol>
+      </div>
+      <div>
+        <h3 class="h3">Productos y servicios que se evalúan</h3>
+        <ul class="chips">
+          <li>Resolución de contingencias en distribución (respuesta en ~1 min)</li>
+          <li>Balance en la red de distribución (15 min)</li>
+          <li>Capacidad para subastas de energía y balance</li>
+          <li>Equilibrado de carteras de clientes</li>
+          <li>Servicios complementarios: regulación secundaria y terciaria</li>
+        </ul>
+        <h3 class="h3" style="margin-top: 28px">Cargas flexibles estudiadas</h3>
+        <ul class="chips">
+          <li>Climatización</li><li>Ventilación</li><li>Agua caliente sanitaria</li><li>Bombeo de agua</li><li>Almacenamiento de energía</li><li>Recarga de vehículos eléctricos</li>
+        </ul>
+        <p style="margin-top: 22px; font-size: .95rem; color: var(--muted)">La comunicación entre agregador, prosumidores y operadores se plantea sobre el estándar abierto <strong>OpenADR 2.0</strong>, y la validación se hará con datos reales de edificios tipo, como los de la UPV y las oficinas de REGENERA.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= CONSORCIO ================= -->
+<section class="section section--alt" id="consorcio" aria-labelledby="h-consorcio" style="padding-block: clamp(48px, 6vw, 80px)">
+  <div class="wrap">
+    <div class="section__head" style="margin-bottom: 28px">
+      <p class="eyebrow">Quién lo hace</p>
+      <h2 id="h-consorcio">Una empresa y una universidad</h2>
+    </div>
+    <div class="partners">
+      <article class="card partner">
+        <span class="partner__role">Coordinador</span>
+        <h3>REGENERA LEVANTE, S.L.</h3>
+        <p>Pyme de servicios energéticos (ESCO) con sede en Murcia. Aporta su experiencia en el desarrollo y la comercialización de soluciones energéticas, sus instalaciones y su conocimiento del mercado. Lidera las actividades de definición del mercado y de validación del modelo de negocio.</p>
+      </article>
+      <article class="card partner">
+        <span class="partner__role">Socio</span>
+        <h3>Universitat Politècnica de València</h3>
+        <p>Organismo público de investigación con amplia trayectoria en redes inteligentes, respuesta de la demanda y mercados energéticos. Lidera el desarrollo de la plataforma del agregador y las simulaciones, y contribuye a la difusión científica de los resultados.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ================= ACTUACIONES ================= -->
+<section class="section" id="actuaciones" aria-labelledby="h-act">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Actuaciones</p>
+      <h2 id="h-act">Un plan de trabajo en tres actividades</h2>
+      <p class="lead">De entender el mercado, a construir la plataforma del agregador, a demostrar que el modelo de negocio funciona. Los plazos se cuentan en meses desde el inicio (M1 = enero de 2025).</p>
+    </div>
+
+    <div class="acts">
+      <article class="card act">
+        <div class="act__top"><span class="act__n">Actividad 1 · M1–M12</span><span class="chip" data-plan="a1"></span></div>
+        <h3>Definición del sistema de transacción en el mercado energético</h3>
+        <p>Estudio del mercado eléctrico actual y de su evolución según las directivas europeas, identificación de los nuevos actores y definición del agregador y de los requisitos técnicos de su plataforma.</p>
+        <ul>
+          <li>T1.1 Funcionamiento y regulación del mercado <span>M1–M3</span></li>
+          <li>T1.2 Actores: posición actual y final <span>M1–M9</span></li>
+          <li>T1.3 Definición del agregador y requisitos técnicos <span>M3–M12</span></li>
+        </ul>
+        <div class="act__meta"><span><b>Lidera:</b> REGENERA · <b>Participa:</b> UPV</span></div>
+        <div class="hitos">
+          <span><strong>Hito 1.1</strong> · <span class="mes" data-mes="3">M3</span> · Conocimiento profundo del mercado eléctrico</span>
+          <span><strong>Hito 1.2</strong> · <span class="mes" data-mes="6">M6</span> · Actores actuales y previstos y sus roles</span>
+          <span><strong>Hito 1.3</strong> · <span class="mes" data-mes="12">M12</span> · Imagen completa del agregador y sus requisitos</span>
+        </div>
+      </article>
+
+      <article class="card act act--uv">
+        <div class="act__top"><span class="act__n">Actividad 2 · M3–M24</span><span class="chip" data-plan="a2"></span></div>
+        <h3>Desarrollo del sistema de gestión del agregador</h3>
+        <p>Desarrollo de la plataforma, herramienta principal del agregador: adquisición de datos, cuantificación de la flexibilidad, algoritmos de aprendizaje automático, control y simulación de transacciones.</p>
+        <ul>
+          <li>T2.1 Sistema energético actual y caracterización de procesos <span>M4–M8</span></li>
+          <li>T2.2 Software y módulos para cada actor <span>M3–M19</span></li>
+          <li>T2.3 Simulación de interacciones y transacciones <span>M3–M24</span></li>
+        </ul>
+        <div class="act__meta"><span><b>Lidera:</b> UPV · <b>Participa:</b> REGENERA</span></div>
+        <div class="hitos">
+          <span><strong>Hito 2.1</strong> · <span class="mes" data-mes="8">M8</span> · Información técnica y caracterización de los sistemas</span>
+          <span><strong>Hito 2.2</strong> · <span class="mes" data-mes="19">M19</span> · Herramienta principal de gestión de la flexibilidad</span>
+          <span><strong>Hito 2.3</strong> · <span class="mes" data-mes="24">M24</span> · Herramienta de simulación de transacciones</span>
+        </div>
+      </article>
+
+      <article class="card act">
+        <div class="act__top"><span class="act__n">Actividad 3 · M19–M24</span><span class="chip" data-plan="a3"></span></div>
+        <h3>Simulación y análisis de viabilidad del modelo de negocio</h3>
+        <p>Validación de la plataforma con datos reales de prosumidores, estudio de la viabilidad económica para el prosumidor y para el resto de agentes, y cuantificación de la seguridad que el agregador aporta a la red mediante indicadores clave (KPI).</p>
+        <ul>
+          <li>Validación con edificios tipo de la UPV y de REGENERA</li>
+          <li>Dimensionamiento de la cartera de prosumidores necesaria</li>
+          <li>Viabilidad técnica y económica del modelo</li>
+        </ul>
+        <div class="act__meta"><span><b>Lidera:</b> REGENERA · <b>Participa:</b> UPV</span></div>
+        <div class="hitos">
+          <span><strong>Hito 3</strong> · <span class="mes" data-mes="24">M24</span> · Modelo de negocio rentable técnica y económicamente</span>
+        </div>
+      </article>
+    </div>
+
+    <div class="gantt-wrap">
+      <h3 class="h3">Calendario</h3>
+      <div class="gantt-scroll" tabindex="0" aria-label="Diagrama de calendario del proyecto, desplazable horizontalmente">
+        <div class="gantt" id="gantt" role="table" aria-label="Calendario de actividades y tareas"></div>
+      </div>
+      <div class="g-legend" id="g-legend" aria-hidden="true">
+        <span><i style="background:var(--navy)"></i>Lidera REGENERA</span>
+        <span><i style="background:var(--teal)"></i>Lidera UPV</span>
+        <span><i style="background:var(--amber)"></i>Hoy</span>
+        <span><i style="background:repeating-linear-gradient(135deg,#8a93a6 0 3px,#d5dbe5 3px 6px)"></i>Rayado: plazo previsto finalizado</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= RESULTADOS ================= -->
+<section class="section section--alt" id="resultados" aria-labelledby="h-res">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Resultados</p>
+      <h2 id="h-res">Qué va a entregar FLEXDEMAND</h2>
+      <p class="lead">Resultados previstos en el plan de trabajo, agrupados por actividad. Se marcan como <em>disponibles</em>, con enlace cuando proceda, a medida que se completan y se hacen públicos.</p>
+    </div>
+    <div class="res">
+      <div class="card res__col">
+        <h3>Actividad 1 · Mercado y agregador</h3>
+        <p>Previsto para <span class="mes" data-mes="12">M12</span></p>
+        <ol>
+          <li data-r="R1.1"><span class="rid">R1.1</span><span>Comprensión de todos los mercados del sistema eléctrico e identificación de aquellos en los que se podría participar.</span></li>
+          <li data-r="R1.2"><span class="rid">R1.2</span><span>Análisis del potencial del agregador en los escenarios derivados de la transposición de las directivas europeas.</span></li>
+          <li data-r="R2"><span class="rid">R2</span><span>Mapas esquemáticos de los actores del sistema y del mercado eléctrico.</span></li>
+          <li data-r="R3.1"><span class="rid">R3.1</span><span>Definición del agregador orientada a sus funciones y a los medios que necesita.</span></li>
+          <li data-r="R3.2"><span class="rid">R3.2</span><span>Cuantificación de los recursos materiales necesarios, validada con los equipos que se ensayen.</span></li>
+        </ol>
+        <p class="entreg" data-r="E1"><b>Entregable E1</b> · Informe de funcionamiento del sistema eléctrico: situación actual y perspectiva de futuro.</p>
+      </div>
+      <div class="card res__col">
+        <h3>Actividad 2 · Plataforma</h3>
+        <p>Previsto para <span class="mes" data-mes="24">M24</span></p>
+        <ol>
+          <li data-r="R4"><span class="rid">R4</span><span>Modelización del comportamiento de las instalaciones tipo de los prosumidores, esencial para validar la viabilidad técnica.</span></li>
+          <li data-r="R5"><span class="rid">R5</span><span>Software con los módulos básicos para estudiar el potencial técnico y económico del modelo de negocio.</span></li>
+          <li data-r="R6"><span class="rid">R6</span><span>Módulo de simulación que permite al agregador conocer los productos que podría comercializar.</span></li>
+        </ol>
+        <p class="entreg" data-r="E2"><b>Entregable E2</b> · Informe descriptivo de la plataforma.</p>
+      </div>
+      <div class="card res__col">
+        <h3>Actividad 3 · Viabilidad</h3>
+        <p>Previsto para <span class="mes" data-mes="24">M24</span></p>
+        <ol>
+          <li data-r="R7"><span class="rid">R7</span><span>Demostración de la viabilidad técnica y económica del modelo de negocio, con las correcciones que resulten necesarias.</span></li>
+        </ol>
+        <p class="entreg" data-r="E3"><b>Entregable E3</b> · Informe descriptivo del modelo de negocio validado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ================= NOVEDADES ================= -->
+<section class="section" id="novedades" aria-labelledby="h-nov">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Novedades</p>
+      <h2 id="h-nov">Avances, eventos y publicaciones</h2>
+      <p class="lead">Actividades de comunicación y difusión de FLEXDEMAND, de la más reciente a la más antigua.</p>
+    </div>
+    <div class="filters" id="filters" role="group" aria-label="Filtrar por tipo" hidden></div>
+    <ol class="news" id="news" aria-live="polite">
+      <noscript><li class="card new"><div><h3>Activa JavaScript para ver las novedades</h3></div></li></noscript>
+    </ol>
+    <p class="news__note">
+      <svg width="20" height="20" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="10" r="8"/><path d="M10 9v5M10 6.2v.1"/></svg>
+      <span>Esta sección se actualiza a medida que avanza el proyecto, conforme al Plan de Comunicación y Difusión comprometido en la memoria técnica.</span>
+    </p>
+  </div>
+</section>
+
+<!-- ================= DIFUSIÓN ================= -->
+<section class="section section--alt" id="difusion" aria-labelledby="h-dif">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Plan de comunicación y difusión</p>
+      <h2 id="h-dif">Cómo compartimos el proyecto</h2>
+      <p class="lead">El consorcio se ha comprometido a dar visibilidad al proyecto y a sus resultados a través de estos canales.</p>
+    </div>
+    <ul class="chan">
+      <li>
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="22" height="16" rx="2.5"/><path d="M3 10h22M9 25h10M14 21v4"/></svg>
+        <b>Web y newsletters</b><span>Esta página y boletines electrónicos periódicos para el intercambio de conocimiento.</span>
+      </li>
+      <li>
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="8" cy="14" r="3.5"/><circle cx="20" cy="7" r="3.5"/><circle cx="20" cy="21" r="3.5"/><path d="M11.2 12.4l5.6-3.2M11.2 15.6l5.6 3.2"/></svg>
+        <b>Redes sociales</b><span>Contenido digital, infografías y vídeos explicativos, en especial en LinkedIn.</span>
+      </li>
+      <li>
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5h14v18H8a3 3 0 0 1-3-3V5zM19 10h4v10a3 3 0 0 1-3 3M9 10h6M9 14h6M9 18h4"/></svg>
+        <b>Prensa</b><span>Notas de prensa para medios locales, nacionales y especializados en energía y sostenibilidad.</span>
+      </li>
+      <li>
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h10l5 5v17H7z"/><path d="M17 3v5h5M11 13h7M11 17h7M11 21h4"/></svg>
+        <b>Publicaciones científicas</b><span>Artículos en revistas de alto impacto, con énfasis en el acceso abierto.</span>
+      </li>
+      <li>
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 22V9l10-5 10 5v13M2 22h24M10 22v-7h8v7"/></svg>
+        <b>Congresos y seminarios</b><span>Ponencias y pósteres en foros como IEEE ISGT y la IEEE International Conference on Smart Grids.</span>
+      </li>
+      <li>
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="10" cy="9" r="3.5"/><circle cx="20" cy="11" r="2.8"/><path d="M3 23c0-4 3-7 7-7s7 3 7 7M17 17.5c.9-.4 1.8-.5 2.6-.5 3 0 5.4 2.3 5.4 5.5"/></svg>
+        <b>Eventos de divulgación</b><span>Jornadas abiertas al público general sobre eficiencia, emisiones y transición energética.</span>
+      </li>
+      <li>
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="6" width="22" height="16" rx="2.5"/><path d="M12 11l6 3-6 3z"/></svg>
+        <b>Audiovisual</b><span>Vídeo promocional con los resultados generales y la evaluación de la plataforma.</span>
+      </li>
+      <li>
+        <svg width="28" height="28" viewBox="0 0 28 28" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="14" r="10.5"/><path d="M3.5 14h21M14 3.5c3 3 4.5 6.500 4.500 10.500S17 21.500 14 24.500M14 3.500c-3 3-4.500 6.500-4.500 10.500s1.500 7.500 4.500 10.500"/></svg>
+        <b>Castellano e inglés</b><span>Materiales escritos en ambos idiomas, en PDF, para su difusión internacional.</span>
+      </li>
+    </ul>
+    <p class="kpis"><b>Cómo medimos el impacto:</b> artículos publicados en revistas indexadas, participación en congresos, cobertura mediática, asistencia a eventos de divulgación y valoración de la comunidad científica, del sector energético y de la sociedad.</p>
+  </div>
+</section>
+
+<!-- ================= FINANCIACIÓN ================= -->
+<section class="section" id="financiacion" aria-labelledby="h-fin">
+  <div class="wrap">
+    <div class="section__head">
+      <p class="eyebrow">Financiación</p>
+      <h2 id="h-fin">Apoyo de la Unión Europea</h2>
+    </div>
+    <div class="fin">
+      <div>
+        <img class="fin__eu" src="assets/logos/ue-nextgenerationeu.png" width="3347" height="836" alt="Emblema de la Unión Europea. Financiado por la Unión Europea – NextGenerationEU">
+        <p class="fin__statement">Plan de Recuperación, Transformación y Resiliencia – Financiado por la Unión Europea – NextGenerationEU</p>
+        <p>FLEXDEMAND cuenta con una ayuda del <strong>Instituto para la Diversificación y Ahorro de la Energía (IDAE)</strong>, del Ministerio para la Transición Ecológica y el Reto Demográfico, concedida en el programa de ayudas a proyectos de <strong>nuevos modelos de negocio en la transición energética</strong>. El programa se financia con fondos europeos del Mecanismo de Recuperación y Resiliencia, a través del Plan de Recuperación, Transformación y Resiliencia (PRTR) del Gobierno de España.</p>
+        <p class="disclaimer">Financiado por la Unión Europea – NextGenerationEU. Sin embargo, los puntos de vista y las opiniones expresadas son únicamente los del autor o autores y no reflejan necesariamente los de la Unión Europea o la Comisión Europea. Ni la Unión Europea ni la Comisión Europea pueden ser consideradas responsables de las mismas.</p>
+      </div>
+      <dl class="dl">
+        <div><dt>Programa</dt><dd>Ayudas a proyectos de nuevos modelos de negocio en la transición energética, en el marco del Plan de Recuperación, Transformación y Resiliencia</dd></div>
+        <div><dt>Línea de ayuda</dt><dd>Innovación en la transición energética</dd></div>
+        <div><dt>Área de actividad</dt><dd>Productos y servicios innovadores que proporcionan flexibilidad al sistema energético</dd></div>
+        <div><dt>PRTR</dt><dd>Componente 8, Inversión 3 (C8, I3)</dd></div>
+        <div><dt>Bases reguladoras</dt><dd>Orden TED/1359/2022, de 28 de diciembre</dd></div>
+        <div><dt>Convocatoria</dt><dd>Primera convocatoria. Resolución de 2 de junio de 2023 del Consejo de Administración del IDAE</dd></div>
+        <div><dt>Beneficiarios</dt><dd>REGENERA LEVANTE, S.L. (coordinador) y Universitat Politècnica de València</dd></div>
+        <div id="ayuda-importe" hidden><dt>Importe de la ayuda</dt><dd></dd></div>
+        <div id="ayuda-inversion" hidden><dt>Inversión total</dt><dd></dd></div>
+        <div><dt>Más información</dt><dd><a href="https://www.idae.es" target="_blank" rel="noopener">idae.es</a> · <a href="https://planderecuperacion.gob.es" target="_blank" rel="noopener">planderecuperacion.gob.es</a> · #PlanDeRecuperación</dd></div>
+      </dl>
+    </div>
+
+
+    <div class="contact" id="contacto" hidden></div>
+  </div>
+</section>
+
+</main>
+
+<!-- ================= PIE ================= -->
+<footer class="footer">
+  <div class="footer__logos">
+    <div class="wrap fundbar__in">
+      <img class="lg" src="assets/logos/ue-nextgenerationeu.png" width="3347" height="836" alt="Financiado por la Unión Europea – NextGenerationEU">
+      <div class="fundbar__inst">
+        <img class="lg" src="assets/logos/miteco-idae.png" width="975" height="156" alt="Ministerio para la Transición Ecológica y el Reto Demográfico e IDAE">
+        <img class="lg" src="assets/logos/prtr.png" width="1751" height="304" alt="Plan de Recuperación, Transformación y Resiliencia">
+        <img class="lg" src="assets/logos/nuevos-modelos-de-negocio.png" width="1400" height="428" alt="Nuevos Modelos de Negocio">
+      </div>
+    </div>
+  </div>
+  <div class="wrap footer__body">
+    <div>
+      <div class="footer__brand"><div class="logo-card"><img src="assets/logos/flexdemand-horizontal.svg" alt="FLEXDEMAND. Agregación inteligente de la demanda eléctrica" width="200" height="52"></div></div>
+      <p>Proyecto <strong>FLEXDEMAND</strong>: Flexibilización del sistema eléctrico mediante la introducción de agregadores para la gestión de la demanda eléctrica. Coordinado por REGENERA LEVANTE, S.L. con la Universitat Politècnica de València.</p>
+    </div>
+    <div>
+      <h2>Financiación</h2>
+      <p><strong>Plan de Recuperación, Transformación y Resiliencia – Financiado por la Unión Europea – NextGenerationEU.</strong> Ayuda concedida por el IDAE en el marco de la Orden TED/1359/2022.</p>
+      <p>Financiado por la Unión Europea – NextGenerationEU. Sin embargo, los puntos de vista y las opiniones expresadas son únicamente los del autor o autores y no reflejan necesariamente los de la Unión Europea o la Comisión Europea. Ni la Unión Europea ni la Comisión Europea pueden ser consideradas responsables de las mismas.</p>
+    </div>
+  </div>
+  <div class="wrap footer__base">
+    <span>© 2025–2026 Consorcio FLEXDEMAND (REGENERA LEVANTE, S.L. y Universitat Politècnica de València)</span>
+    <a href="#inicio">Volver arriba ↑</a>
+  </div>
+</footer>
+
+<script src="data/actualizaciones.js"></script>
+<script src="js/main.js"></script>
+</body>
+</html>
