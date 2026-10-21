@@ -47,7 +47,8 @@
     { id: "t23", tipo: "tarea", n: "T2.3 Simulación de interacciones y transacciones",    ini: 3,  fin: 24, uv: true },
     { id: "a3",  tipo: "act",   n: "Actividad 3 · Simulación y viabilidad del modelo",    ini: 19, fin: 24, uv: false }
   ];
-  /* Los meses del plan están pensados para 24; si se amplía el plazo, el último mes se estira */
+  /* El plan original es de 24 meses. Si se amplía el plazo (duracionMeses), las actividades
+     que terminaban en el último mes (M24) se alargan hasta el nuevo final; el resto no cambia. */
   PLAN.forEach(function (p) { if (p.fin === 24) p.fin = N; });
 
   var ESTADOS = {
@@ -72,6 +73,11 @@
     c.setAttribute("data-s", s);
     c.textContent = ESTADOS[s];
   });
+
+  /* Duración y año de fin allí donde aparecen escritos en la página */
+  $$(".nfin").forEach(function (s) { s.textContent = N; });
+  var anyfin = $("#anyfin");
+  if (anyfin) anyfin.textContent = fin.getFullYear();
 
   /* Etiquetas M-n con su fecha */
   $$(".mes[data-mes]").forEach(function (s) {

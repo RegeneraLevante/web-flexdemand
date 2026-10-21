@@ -11,13 +11,14 @@ window.FLEXDEMAND = {
 
   /* 1) CALENDARIO
      Fecha de inicio (AAAA-MM-DD) y duración en meses. De aquí salen el
-     "Mes X de 24", el diagrama de calendario y los estados de cada actividad.
+     "Mes X de N", el diagrama de calendario y los estados de cada actividad.
      OJO: la memoria técnica preveía el inicio el 1/07/2024; aquí se usa el
-     inicio real (1/01/2025). Si el plazo de ejecución se ampliara, cambia
-     duracionMeses (p. ej. 30) y el calendario se estira solo. */
+     inicio real (1/01/2025). Plazo ampliado a 30 meses (fin: 30/06/2027). Si
+     vuelve a cambiar, modifica duracionMeses y el calendario, las fechas y los
+     textos de duración se ajustan solos. */
   proyecto: {
     inicio: "2025-01-01",
-    duracionMeses: 24
+    duracionMeses: 30
   },
 
   /* 2) DATOS DE LA AYUDA (opcionales)
@@ -76,7 +77,7 @@ window.FLEXDEMAND = {
       fecha: "2025-01-01",
       tipo: "hito",
       titulo: "Arranca FLEXDEMAND",
-      resumen: "El 1 de enero de 2025 comienza la ejecución del proyecto, con una duración prevista de 24 meses. REGENERA coordina el consorcio junto con la Universitat Politècnica de València. Según el plan de trabajo, las primeras líneas son el estudio del mercado eléctrico y la definición de sus actores y del agregador."
+      resumen: "El 1 de enero de 2025 comienza la ejecución del proyecto, REGENERA coordina el consorcio junto con la Universitat Politècnica de València. Según el plan de trabajo, las primeras líneas son el estudio del mercado eléctrico y la definición de sus actores y del agregador."
     }
   ]
 };
