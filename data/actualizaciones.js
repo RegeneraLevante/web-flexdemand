@@ -23,7 +23,7 @@ window.FLEXDEMAND = {
   /* 2) DATOS DE LA AYUDA (opcionales)
      Se muestran en la sección "Financiación" solo si los rellenas. */
   ayuda: {
-    importeConcedido: "",      // p. ej. "649.700 €"  (importe CONCEDIDO, no solicitado)
+    importeConcedido: "",      // p. ej. "123.456 €"  (importe CONCEDIDO, no solicitado)
     inversionTotal: ""         // p. ej. "1.300.000 €"
   },
 
