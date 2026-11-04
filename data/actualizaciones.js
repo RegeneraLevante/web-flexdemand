@@ -13,12 +13,12 @@ window.FLEXDEMAND = {
      Fecha de inicio (AAAA-MM-DD) y duración en meses. De aquí salen el
      "Mes X de N", el diagrama de calendario y los estados de cada actividad.
      OJO: la memoria técnica preveía el inicio el 1/07/2024; aquí se usa el
-     inicio real (1/01/2025). Plazo ampliado a 30 meses (fin: 30/06/2027). Si
+     inicio real (1/01/2025). Plazo ampliado a 36 meses (fin: 31/12/2027). Si
      vuelve a cambiar, modifica duracionMeses y el calendario, las fechas y los
      textos de duración se ajustan solos. */
   proyecto: {
     inicio: "2025-01-01",
-    duracionMeses: 30
+    duracionMeses: 36
   },
 
   /* 2) DATOS DE LA AYUDA (opcionales)
