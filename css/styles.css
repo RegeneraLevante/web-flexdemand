@@ -212,17 +212,7 @@ ul, ol { margin: 0; padding: 0; }
 .new h3 { font-size: 1.3rem; margin-bottom: 8px; }
 .new p { margin: 0 0 10px; color: #2a3547; }
 .new .more { font-weight: 600; }
-.news__note { margin-top: 24px; font-size: .95rem; color: var(--muted); display: flex; gap: 10px; align-items: flex-start; }
-.news__note svg { flex: none; margin-top: 3px; color: var(--teal); }
 
-/* Difusión */
-.chan { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 16px; list-style: none; }
-.chan li { background: #fff; border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; }
-.chan svg { color: var(--teal); margin-bottom: 12px; }
-.chan b { display: block; color: var(--navy); font-size: 1rem; margin-bottom: 4px; line-height: 1.25; }
-.chan span { font-size: .9rem; color: var(--muted); line-height: 1.45; display: block; }
-.kpis { margin-top: 28px; font-size: .95rem; color: var(--muted); }
-.kpis b { color: var(--ink); }
 
 /* Financiación */
 .fin { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: clamp(24px, 4vw, 56px); align-items: start; }
@@ -233,6 +223,7 @@ ul, ol { margin: 0; padding: 0; }
 .dl div:last-child { border-bottom: 1px solid var(--line); }
 .dl dt { font-size: .8rem; font-weight: 700; color: var(--muted); letter-spacing: .06em; text-transform: uppercase; padding-top: 2px; }
 .dl dd { margin: 0; font-size: .98rem; color: var(--ink); }
+.section--alt .disclaimer { background: #fff; border: 1px solid var(--line); }
 .disclaimer { margin-top: 24px; font-size: .88rem; color: var(--muted); background: var(--bg); border-radius: 10px; padding: 14px 16px; }
 
 /* Contacto */
@@ -255,7 +246,6 @@ ul, ol { margin: 0; padding: 0; }
 @media (max-width: 1080px) {
   .acts { grid-template-columns: 1fr; }
   .res { grid-template-columns: 1fr; }
-  .chan { grid-template-columns: repeat(2, minmax(0, 1fr)); }
   .facts__grid { grid-template-columns: 1fr 1fr; }
   .fact:nth-child(3) { border-left: 0; }
   .fact:nth-child(n+3) { border-top: 1px solid var(--line); }
@@ -281,7 +271,6 @@ ul, ol { margin: 0; padding: 0; }
   .fact__v { font-size: 1.35rem; }
   .card { padding: 22px; }
   .new { grid-template-columns: 1fr; padding: 20px; }
-  .chan { grid-template-columns: 1fr; }
   .dl div { grid-template-columns: 1fr; gap: 4px; }
   .flow__col { grid-template-columns: 1fr; }
   .fundbar__in { gap: 12px; }
