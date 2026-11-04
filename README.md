@@ -6,9 +6,7 @@ Web estática (HTML + CSS + JS, sin dependencias ni cookies). Se puede alojar en
 Todo lo que cambia con el avance del proyecto está en **`data/actualizaciones.js`** (con instrucciones dentro):
 - **Novedades** (notas de prensa, eventos, publicaciones, vídeos…): copiar y pegar una entrada.
 - **Resultados y entregables (R1–R7, E1–E3)**: marcar `disponible` y añadir el enlace al PDF.
-- **Estado de actividades**: por defecto se deduce del calendario; se puede fijar a mano.
 - **Importe de la ayuda, inversión y contacto**: opcionales; solo se muestran si se rellenan.
-- **Calendario**: si se amplía el plazo, cambiar `duracionMeses`.
 
 ## Cumplimiento del manual de imagen del IDAE
 - Barra de logotipos oficiales en la cabecera y en el pie, en el orden del manual (UE · MITECO + IDAE · PRTR · Nuevos Modelos de Negocio), misma altura, sobre fondo blanco, sin deformar ni recolorear.
