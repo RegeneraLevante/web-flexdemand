@@ -77,7 +77,7 @@ window.FLEXDEMAND = {
       fecha: "2025-01-01",
       tipo: "hito",
       titulo: "Arranca FLEXDEMAND",
-      resumen: "El 1 de enero de 2025 comienza la ejecución del proyecto, REGENERA coordina el consorcio junto con la Universitat Politècnica de València. Según el plan de trabajo, las primeras líneas son el estudio del mercado eléctrico y la definición de sus actores y del agregador."
+      resumen: "El 1 de enero de 2025 comienza la ejecución del proyecto. REGENERA coordina el consorcio junto con la Universitat Politècnica de València. Según el plan de trabajo, las primeras líneas son el estudio del mercado eléctrico y la definición de sus actores y del agregador."
     }
   ]
 };
