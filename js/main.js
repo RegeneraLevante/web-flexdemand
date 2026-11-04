@@ -43,9 +43,9 @@
     { id: "t13", tipo: "tarea", n: "T1.3 Definición del agregador y requisitos técnicos", ini: 3,  fin: 12, uv: true },
     { id: "a2",  tipo: "act",   n: "Actividad 2 · Sistema de gestión del agregador",      ini: 3,  fin: 24, uv: true },
     { id: "t21", tipo: "tarea", n: "T2.1 Sistema energético y caracterización de procesos", ini: 4, fin: 8,  uv: false },
-    { id: "t22", tipo: "tarea", n: "T2.2 Software y módulos para cada actor",             ini: 3,  fin: 19, uv: true },
+    { id: "t22", tipo: "tarea", n: "T2.2 Software y módulos para cada actor",             ini: 3,  fin: 29, uv: true },
     { id: "t23", tipo: "tarea", n: "T2.3 Simulación de interacciones y transacciones",    ini: 3,  fin: 24, uv: true },
-    { id: "a3",  tipo: "act",   n: "Actividad 3 · Simulación y viabilidad del modelo",    ini: 19, fin: 24, uv: false }
+    { id: "a3",  tipo: "act",   n: "Actividad 3 · Simulación y viabilidad del modelo",    ini: 25, fin: 24, uv: false }
   ];
   /* El plan original es de 24 meses. Si se amplía el plazo (duracionMeses), las actividades
      que terminaban en el último mes (M24) se alargan hasta el nuevo final; el resto no cambia. */
