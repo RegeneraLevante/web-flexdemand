@@ -16,11 +16,21 @@ window.FLEXDEMAND = {
     inversionTotal: ""         // p. ej. "1.300.000 €"
   },
 
-  /* 2) CONTACTO (opcional). Si lo dejas vacío, el bloque no aparece. */
+  /* 2) CONTACTO (opcional). Si lo dejas vacío, el bloque no aparece.
+     El enlace a LinkedIn del proyecto ya está fijo en Novedades
+     y en el pie; rellena "linkedin" solo si quieres repetirlo aquí. */
   contacto: {
     email: "",                 // p. ej. "flexdemand@..."
     linkedin: "",              // URL completa del perfil o página de LinkedIn
     web: ""
+  },
+
+  /* 2b) NEWSLETTER (con Microsoft Forms)
+     Pega aquí el enlace para compartir el formulario de suscripción de
+     Microsoft Forms (Recopilar respuestas → Copiar vínculo). Mientras esté
+     vacío, los botones "Newsletter" / "Suscribirme al boletín" no aparecen. */
+  newsletter: {
+    formulario: "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=0bhiZcNdVEO9jyWZP6JBVCqPzxXbWfRNsY0cbtLPM8VUNjhVNzhGNUE5R1pZVTJLUjQwRlM0QzIwSi4u"
   },
 
   /* 3) RESULTADOS Y ENTREGABLES

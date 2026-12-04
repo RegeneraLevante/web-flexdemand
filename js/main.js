@@ -112,6 +112,16 @@
     pinta();
   })();
 
+  /* --- Newsletter ---------------------------------------------------------
+     Los botones abren el formulario de Microsoft Forms en una pestaña nueva.
+     Solo aparecen si data/actualizaciones.js tiene newsletter.formulario. */
+  (function () {
+    var url = (D.newsletter || {}).formulario;
+    if (!url) return;
+    $$("[data-newsletter]").forEach(function (a) { a.href = url; });
+    $$("[data-newsletter], [data-newsletter-text], [data-newsletter-item]").forEach(function (n) { n.hidden = false; });
+  })();
+
   /* --- Menú móvil y sección activa -------------------------------------- */
   (function () {
     var btn = $(".nav__toggle"), menu = $("#menu");

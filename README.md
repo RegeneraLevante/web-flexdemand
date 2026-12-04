@@ -8,6 +8,19 @@ Todo lo que cambia con el avance del proyecto está en **`data/actualizaciones.j
 - **Resultados y entregables (R1–R7, E1–E3)**: marcar `disponible` y añadir el enlace al PDF.
 - **Importe de la ayuda, inversión y contacto**: opcionales; solo se muestran si se rellenan.
 
+## LinkedIn y newsletter
+- El enlace a la página de LinkedIn del proyecto está en el pie (botón «Síguenos en LinkedIn») y al final de **Novedades**.
+- La **newsletter** usa un formulario de **Microsoft Forms** de la cuenta de empresa: los botones de suscripción (cabecera, Novedades y pie) lo abren en una pestaña nueva. Las respuestas se consultan en Forms o en Excel.
+- **Los botones de suscripción no aparecen hasta pegar el enlace del formulario** en `newsletter.formulario` de `data/actualizaciones.js`.
+- Configuración necesaria en Forms: «Cualquier persona puede responder». Las preguntas (nombre, apellidos, correo, empresa, cargo, perfil y aceptación de la privacidad, con la información básica de protección de datos) deben coincidir con las que describe `politica-privacidad.html`.
+
+### Cómo enviar los boletines
+- Desde el buzón compartido **flexdemand@regeneraenergy.es** (campo «De»), con todos los suscriptores **en CCO** (nunca en Para o CC). Así las respuestas y las bajas llegan a ese buzón.
+- Al final de cada boletín: «Si no quieres recibir más boletines, responde a este correo con la palabra BAJA». Cuando alguien lo pida, bórralo de la hoja.
+
+### Antes de publicar el formulario
+- Pon en la información básica del formulario de Forms el enlace a `politica-privacidad.html` de la web publicada.
+
 ## Cumplimiento del manual de imagen del IDAE
 - Barra de logotipos oficiales en la cabecera y en el pie, en el orden del manual (UE · MITECO + IDAE · PRTR · Nuevos Modelos de Negocio), misma altura, sobre fondo blanco, sin deformar ni recolorear.
 - El logo del proyecto va en una segunda línea (barra de navegación) y nunca supera la altura de los oficiales.
@@ -15,7 +28,7 @@ Todo lo que cambia con el avance del proyecto está en **`data/actualizaciones.j
 - Los logos oficiales proceden del PPT y del manual (`assets/logos/`). El de «Nuevos Modelos de Negocio» se ha extraído en vectorial del PDF del manual; si IDAE facilita el original (SVG/PNG de alta resolución), conviene sustituirlo.
 
 ## Pendiente de completar
-- Contacto y enlace a LinkedIn (`contacto` en el archivo de datos).
-- Si se añaden analítica, formularios o newsletter con suscripción: aviso legal, política de privacidad y de cookies.
+- Contacto (`contacto` en el archivo de datos).
+- Aviso legal (art. 10 de la LSSI). La web sigue sin usar cookies; si se añade analítica, hará falta política de cookies.
 - Versión en inglés (la memoria compromete material en castellano e inglés).
 - Cartelería física (cartel temporal A3 y placa permanente): el manual del IDAE ofrece plantillas editables.

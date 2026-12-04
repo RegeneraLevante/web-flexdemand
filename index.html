@@ -52,6 +52,12 @@
         <li><a href="#financiacion">Financiación</a></li>
       </ul>
     </nav>
+    <div class="nav__actions">
+      <a class="btn btn--sm btn--navy" href="#suscripcion" data-newsletter hidden target="_blank" rel="noopener" aria-label="Suscribirse a la newsletter (abre en una pestaña nueva)">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+        <span>Newsletter</span>
+      </a>
+    </div>
   </div>
 </header>
 
@@ -329,6 +335,20 @@
     <ol class="news" id="news" aria-live="polite">
       <noscript><li class="card new"><div><h3>Activa JavaScript para ver las novedades</h3></div></li></noscript>
     </ol>
+
+    <div class="follow" id="suscripcion">
+      <div>
+        <h3>Sigue los avances de FLEXDEMAND</h3>
+        <p>Resultados, eventos y publicaciones del proyecto, <span data-newsletter-text hidden>en tu correo con nuestro boletín o </span>en nuestra página de LinkedIn.</p>
+      </div>
+      <div class="follow__cta">
+        <a class="btn btn--amber" href="#suscripcion" data-newsletter hidden target="_blank" rel="noopener">Suscribirme al boletín<span class="sr-only"> (abre en una pestaña nueva)</span></a>
+        <a class="btn btn--li" href="https://www.linkedin.com/company/flexdemand/posts/" target="_blank" rel="noopener">
+          <svg width="20" height="20" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="4" fill="currentColor"/><g fill="#0A66C2"><circle cx="7.4" cy="7.3" r="1.7"/><rect x="5.9" y="9.6" width="3" height="8.6" rx=".4"/><path d="M10.9 9.6h2.8v1.2c.5-.8 1.5-1.5 3-1.5 2.6 0 3.3 1.7 3.3 4v4.9h-3v-4.4c0-1-.2-2-1.5-2s-1.6.9-1.6 2v4.4h-3z"/></g></svg>
+          Seguir en LinkedIn<span class="sr-only"> (abre en una pestaña nueva)</span>
+        </a>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -380,7 +400,7 @@
   </div>
   <div class="wrap footer__body">
     <div>
-      <div class="footer__brand"><div class="logo-card"><img src="assets/logos/flexdemand-horizontal.svg" alt="FLEXDEMAND. Agregación inteligente de la demanda eléctrica" width="200" height="52"></div></div>
+      <div class="footer__brand"><div class="logo-card"><img src="assets/logos/flexdemand-horizontal.svg" alt="FLEXDEMAND. Agregación inteligente de la demanda eléctrica" width="169" height="52"></div></div>
       <p>Proyecto <strong>FLEXDEMAND</strong>: Flexibilización del sistema eléctrico mediante la introducción de agregadores para la gestión de la demanda eléctrica. Coordinado por REGENERA LEVANTE, S.L. con la Universitat Politècnica de València.</p>
     </div>
     <div>
@@ -388,12 +408,21 @@
       <p><strong>Plan de Recuperación, Transformación y Resiliencia – Financiado por la Unión Europea – NextGenerationEU.</strong> Ayuda concedida por el IDAE en el marco de la Orden TED/1359/2022.</p>
       <p>Financiado por la Unión Europea – NextGenerationEU. Sin embargo, los puntos de vista y las opiniones expresadas son únicamente los del autor o autores y no reflejan necesariamente los de la Unión Europea o la Comisión Europea. Ni la Unión Europea ni la Comisión Europea pueden ser consideradas responsables de las mismas.</p>
     </div>
+    <div class="footer__follow">
+      <h2>Síguenos</h2>
+      <a class="li-follow" href="https://www.linkedin.com/company/flexdemand/posts/" target="_blank" rel="noopener">
+        <svg width="22" height="22" viewBox="0 0 24 24" aria-hidden="true"><rect x="1.5" y="1.5" width="21" height="21" rx="4" fill="currentColor"/><g fill="#0A66C2"><circle cx="7.4" cy="7.3" r="1.7"/><rect x="5.9" y="9.6" width="3" height="8.6" rx=".4"/><path d="M10.9 9.6h2.8v1.2c.5-.8 1.5-1.5 3-1.5 2.6 0 3.3 1.7 3.3 4v4.9h-3v-4.4c0-1-.2-2-1.5-2s-1.6.9-1.6 2v4.4h-3z"/></g></svg>
+        Síguenos en LinkedIn<span class="sr-only"> (abre en una pestaña nueva)</span>
+      </a>
+      <p data-newsletter-item hidden><a href="#suscripcion" data-newsletter target="_blank" rel="noopener">Suscribirse al boletín<span class="sr-only"> (abre en una pestaña nueva)</span></a></p>
+    </div>
   </div>
   <div class="wrap footer__base">
     <span>© <span id="anyfin">2025</span> Consorcio FLEXDEMAND (REGENERA LEVANTE, S.L. y Universitat Politècnica de València)</span>
-    <a href="#inicio">Volver arriba ↑</a>
+    <span class="footer__legal"><a href="politica-privacidad.html">Política de privacidad</a><a href="#inicio">Volver arriba ↑</a></span>
   </div>
 </footer>
+
 
 <script src="data/actualizaciones.js"></script>
 <script src="js/main.js"></script>
