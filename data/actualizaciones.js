@@ -75,11 +75,12 @@ window.FLEXDEMAND = {
 
   /* 4) NOVEDADES Y ACTIVIDADES DE DIFUSIÓN
      Una entrada por noticia. Se ordenan solas por fecha (la más reciente arriba).
-       fecha   : "AAAA-MM-DD"
+       fecha   : "AAAA-MM-DD", o "AAAA-MM" si solo se conoce el mes (se muestra "Agosto de 2026")
        tipo    : "hito" | "resultado" | "evento" | "publicacion" | "prensa" | "video"
        titulo  : titular corto
        resumen : 1–3 frases
-       url     : (opcional) enlace a la nota, el artículo, el vídeo…
+       url     : (opcional) enlace a la nota, el artículo, el vídeo… Los que empiezan por #
+                 llevan a una parte de esta misma web (p. ej. "#infografias")
        enlaceTexto : (opcional) texto del enlace; por defecto "Leer más"
      Plantilla para copiar:
        {
@@ -92,6 +93,58 @@ window.FLEXDEMAND = {
      Recuerda: en jornadas y eventos hay que incluir la cláusula de exención de
      responsabilidad de la UE (aparece en el pie de esta web; cópiala de ahí). */
   novedades: [
+    {
+      fecha: "2026-12",
+      tipo: "publicacion",
+      titulo: "Sale el primer boletín de FLEXDEMAND",
+      resumen: "Enviamos la primera newsletter del proyecto, con los avances y resultados de los últimos meses. Cualquier persona interesada puede suscribirse para recibir las próximas en su correo.",
+      url: "#suscripcion",
+      enlaceTexto: "Suscríbete al boletín"
+    },
+    {
+      fecha: "2026-12",
+      tipo: "publicacion",
+      titulo: "Primera infografía: ¿qué es un agregador de demanda?",
+      resumen: "Publicamos la primera infografía divulgativa del proyecto. Explica qué es un agregador de demanda, por qué el sistema eléctrico necesita más flexibilidad, cómo funciona en cuatro pasos y qué pone a prueba FLEXDEMAND.",
+      url: "#infografias",
+      enlaceTexto: "Ver la infografía"
+    },
+    {
+      fecha: "2026-12",
+      tipo: "resultado",
+      titulo: "Resumen del primer entregable del proyecto",
+      resumen: "Presentamos el resumen del entregable E1, el informe sobre el funcionamiento del sistema eléctrico: su situación actual y su perspectiva de futuro, punto de partida para definir el papel del agregador de demanda."
+    },
+    {
+      fecha: "2026-11",
+      tipo: "hito",
+      titulo: "Ensayos de flexibilidad en una bomba de ósmosis",
+      resumen: "Realizamos ensayos de flexibilidad sobre una bomba de ósmosis para medir cuánto puede adelantar, retrasar o reducir su consumo, y durante cuánto tiempo, sin afectar a su funcionamiento."
+    },
+    {
+      fecha: "2026-11",
+      tipo: "hito",
+      titulo: "Lanzamos la web del proyecto",
+      resumen: "Publicamos la web de FLEXDEMAND, con información sobre el proyecto, sus actividades y el consorcio. En ella iremos compartiendo los resultados a medida que estén disponibles y las novedades del proyecto."
+    },
+    {
+      fecha: "2026-08",
+      tipo: "hito",
+      titulo: "Campaña de pruebas de climatización en la oficina de REGENERA",
+      resumen: "Durante agosto llevamos a cabo una campaña de pruebas sobre el sistema de climatización de la oficina de REGENERA para medir la flexibilidad que puede aportar: cuánto puede variar su consumo y durante cuánto tiempo, manteniendo el confort."
+    },
+    {
+      fecha: "2025-11-07",
+      tipo: "evento",
+      titulo: "Reunión y visita en Arco Sur",
+      resumen: "El equipo del proyecto se reúne y visita Arco Sur para avanzar en los trabajos de FLEXDEMAND."
+    },
+    {
+      fecha: "2025-06-18",
+      tipo: "evento",
+      titulo: "Reunión de trabajo en la oficina de REGENERA",
+      resumen: "El equipo del proyecto se reúne en la oficina de REGENERA para revisar el avance de los trabajos de FLEXDEMAND y planificar los siguientes pasos."
+    },
     {
       fecha: "2025-01-01",
       tipo: "hito",

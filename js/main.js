@@ -186,7 +186,7 @@
     var list = $("#news"), bar = $("#filters");
     if (!list) return;
     var TIPOS = { hito: "Hito", resultado: "Resultado", evento: "Evento", publicacion: "Publicación", prensa: "Prensa", video: "Vídeo" };
-    var items = (D.novedades || []).slice().sort(function (a, b) { return a.fecha < b.fecha ? 1 : -1; });
+    var items = (D.novedades || []).slice().sort(function (a, b) { return a.fecha === b.fecha ? 0 : a.fecha < b.fecha ? 1 : -1; });
     var activo = "todas";
 
     function pinta() {
@@ -194,8 +194,10 @@
       var vis = items.filter(function (n) { return activo === "todas" || n.tipo === activo; });
       vis.forEach(function (n) {
         var li = el("li", "card new");
-        var d = new Date(n.fecha + "T00:00:00");
-        var time = el("time", null, fechaLarga(d));
+        var soloMes = /^\d{4}-\d{2}$/.test(n.fecha);      /* "AAAA-MM": se muestra solo mes y año */
+        var d = new Date((soloMes ? n.fecha + "-15" : n.fecha) + "T12:00:00");
+        var txt = soloMes ? d.toLocaleDateString("es-ES", { month: "long", year: "numeric" }) : fechaLarga(d);
+        var time = el("time", null, txt.charAt(0).toUpperCase() + txt.slice(1));
         time.setAttribute("datetime", n.fecha);
         time.appendChild(el("small", null, TIPOS[n.tipo] || "Novedad"));
         var body = el("div");
@@ -203,7 +205,8 @@
         if (n.resumen) body.appendChild(el("p", null, n.resumen));
         if (n.url) {
           var a = el("a", "more", (n.enlaceTexto || "Leer más") + " →");
-          a.href = n.url; a.target = "_blank"; a.rel = "noopener";
+          a.href = n.url;
+          if (n.url.charAt(0) !== "#") { a.target = "_blank"; a.rel = "noopener"; }   /* enlaces a otra web: pestaña nueva */
           body.appendChild(a);
         }
         li.appendChild(time); li.appendChild(body);
