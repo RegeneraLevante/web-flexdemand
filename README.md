@@ -8,6 +8,15 @@ Todo lo que cambia con el avance del proyecto está en **`data/actualizaciones.j
 - **Resultados y entregables (R1–R7, E1–E3)**: marcar `disponible` y añadir el enlace al PDF.
 - **Importe de la ayuda, inversión y contacto**: opcionales; solo se muestran si se rellenan.
 
+## Infografías
+Aparecen al final de la sección **Resultados**: con una sola infografía se muestra una tarjeta destacada; con varias, una cuadrícula. Cada tarjeta abre un visor a pantalla completa (con flechas para pasar de una a otra) y un botón para descargar el PDF.
+
+Para añadir una nueva:
+1. Crea una carpeta en `assets/infografias/`, p. ej. `02-nombre-corto/`, y guarda dentro la imagen horizontal (PNG, JPG o WebP de 1920 px de ancho) y, si hay, el PDF y la versión vertical para móvil.
+2. Añade una entrada en `infografias` dentro de `data/actualizaciones.js` (copia la existente y cambia los datos). Se ordenan solas por fecha, la más reciente primero.
+
+Mejor en WebP que en PNG: pesa bastante menos. Si se añaden `imagen2x` (3840 px) y `miniatura` (960 px), la web elige el tamaño según la pantalla. Si existe `imagenMovil` (versión vertical), es la que se ve en el visor desde el móvil; si no, se ve la horizontal y se recorre con el dedo.
+
 ## LinkedIn y newsletter
 - El enlace a la página de LinkedIn del proyecto está en el pie (botón «Síguenos en LinkedIn») y al final de **Novedades**.
 - La **newsletter** usa un formulario de **Microsoft Forms** de la cuenta de empresa: los botones de suscripción (cabecera, Novedades y pie) lo abren en una pestaña nueva. Las respuestas se consultan en Forms o en Excel.

@@ -43,6 +43,36 @@ window.FLEXDEMAND = {
   resultados: {
   },
 
+  /* 3b) INFOGRAFÍAS (aparecen al final de Resultados)
+     Una entrada por infografía. Se ordenan solas por fecha (la más reciente primero).
+     Guarda los archivos de cada una en su propia carpeta dentro de assets/infografias/.
+       fecha       : "AAAA-MM-DD" (se muestra como mes y año)
+       titulo      : título de la infografía
+       resumen     : 1–2 frases sobre lo que explica
+       carpeta     : carpeta de sus archivos, terminada en /
+       imagen      : imagen horizontal para la web (PNG, JPG o WebP; mejor 1920 px de ancho)
+       imagen2x    : (opcional) la misma a doble tamaño, para pantallas de alta resolución
+       miniatura   : (opcional) versión pequeña para la tarjeta (unos 960 px); si no, usa "imagen"
+       imagenMovil : (opcional) versión vertical para móvil (p. ej. 1080 px de ancho)
+       pdf         : (opcional) PDF para descargar
+       pdfPeso     : (opcional) tamaño del PDF, p. ej. "1,8 MB"
+       alt         : descripción breve de la imagen para quien no puede verla */
+  infografias: [
+    {
+      fecha: "2026-12-14",
+      titulo: "¿Qué es un agregador de demanda?",
+      resumen: "Qué hace un agregador de demanda, por qué el sistema eléctrico necesita más flexibilidad, cómo funciona en cuatro pasos y qué pone a prueba FLEXDEMAND.",
+      carpeta: "assets/infografias/01-agregador-demanda/",
+      imagen: "web-1920.webp",
+      imagen2x: "web-3840.webp",
+      miniatura: "web-960.webp",
+      imagenMovil: "",          // pendiente: la versión de 1080 px aún tiene "[dirección de la web]"
+      pdf: "que-es-un-agregador-de-demanda.pdf",
+      pdfPeso: "1,8 MB",
+      alt: "Infografía «¿Qué es un agregador de demanda?». Explica que el agregador reúne la flexibilidad de muchos consumidores y la ofrece al sistema eléctrico como un único recurso; aporta datos sobre renovables y necesidades de flexibilidad, los equipos que pueden participar, cómo funciona en cuatro pasos (mide, calcula, ofrece y activa), el marco legal en España y el papel de FLEXDEMAND. El texto completo está en el PDF descargable."
+    }
+  ],
+
   /* 4) NOVEDADES Y ACTIVIDADES DE DIFUSIÓN
      Una entrada por noticia. Se ordenan solas por fecha (la más reciente arriba).
        fecha   : "AAAA-MM-DD"
