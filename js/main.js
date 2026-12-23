@@ -36,13 +36,16 @@
         host.appendChild(document.createTextNode(" "));
         host.appendChild(chip);
       }
-      if (info.url) {
-        var a = el("a", null, "Ver documento");
-        a.href = info.url;
+      var enlaces = info.enlaces || (info.url ? [{ texto: "Ver documento", url: info.url }] : []);
+      enlaces.forEach(function (d) {
+        if (!d || !d.url) return;
+        var a = el("a", "doclink", d.texto || "Ver documento");
+        a.href = d.url;
         a.target = "_blank"; a.rel = "noopener";
+        if (d.idioma) { a.lang = d.idioma; a.hreflang = d.idioma; }
         host.appendChild(document.createTextNode(" "));
         host.appendChild(a);
-      }
+      });
     });
   })();
 

@@ -38,9 +38,17 @@ window.FLEXDEMAND = {
      Cuando esté disponible, pon estado: "disponible" y, si hay documento
      público, la url (PDF o página). También vale estado: "en-curso".
      Ids: R1.1 R1.2 R2 R3.1 R3.2 R4 R5 R6 R7  y entregables E1 E2 E3.
-     Ejemplo:
-       "E1": { estado: "disponible", url: "docs/E1-informe-sistema-electrico.pdf" }  */
+     Para varios documentos (p. ej. en dos idiomas), usa "enlaces" en lugar de "url":
+       enlaces: [ { texto: "...", url: "..." }, { texto: "...", url: "...", idioma: "en" } ]
+     Los documentos se guardan en assets/documentos/.  */
   resultados: {
+    "E1": {
+      estado: "disponible",
+      enlaces: [
+        { texto: "Resumen (PDF)", url: "assets/documentos/FLEXDEMAND_E1_Resumen_ES.pdf" },
+        { texto: "Summary in English (PDF)", url: "assets/documentos/FLEXDEMAND_E1_Summary_EN.pdf", idioma: "en" }
+      ]
+    }
   },
 
   /* 3b) INFOGRAFÍAS (aparecen al final de Resultados)
@@ -113,7 +121,9 @@ window.FLEXDEMAND = {
       fecha: "2026-12",
       tipo: "resultado",
       titulo: "Resumen del primer entregable del proyecto",
-      resumen: "Presentamos el resumen del entregable E1, el informe sobre el funcionamiento del sistema eléctrico: su situación actual y su perspectiva de futuro, punto de partida para definir el papel del agregador de demanda."
+      resumen: "Publicamos el resumen del entregable E1, el informe sobre el funcionamiento del sistema eléctrico: su situación actual y su perspectiva de futuro, punto de partida para definir el papel del agregador de demanda. Disponible en español y en inglés.",
+      url: "assets/documentos/FLEXDEMAND_E1_Resumen_ES.pdf",
+      enlaceTexto: "Descargar el resumen (PDF)"
     },
     {
       fecha: "2026-11",
